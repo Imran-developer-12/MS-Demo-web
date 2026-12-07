@@ -1,25 +1,25 @@
-# MS Motor — Business Website
+# AutoPro Garage — Business Website Demo
 
-Full multi-page business website for **MS Motor (Mohammad Sadiq Motor Vehicle Repairing LLC)** — auto repair, car wash & detailing in Al Quoz Industrial Area 4, Dubai.
-
-**Live demo:** https://superb-kulfi-fb1bfd.netlify.app/
+A complete multi-page business website for a fictional auto-repair garage,
+built as a demo. All business details on this site are dummy/placeholder data
+for demonstration purposes only.
 
 ## Pages
 
 - Home — hero, services overview, offers, why choose us
 - Services — servicing, engine, brakes, AC, electrical, bodywork, detailing, roadside assistance
-- Offers — Minor Car Service AED 150 (was AED 200), car wash from AED 25, fleet & regular-customer discounts
-- About — about MS Motor
-- Book Appointment — online booking form (sends details to WhatsApp +971 56 936 5350)
+- Offers — service and wash offers with demo prices
+- About — about the garage
+- Book Appointment — online booking form (sends details to WhatsApp)
 - Contact — address, phone, email, hours, map
+
+## Demo data
+
+Business name, phone, email, address, prices and links are all fictional
+placeholders (e.g. +971 50 000 0000, info@autoprogarage.example.com).
+Do not treat them as real business details.
 
 ## Run it
 
-Open `index.html` in a browser, or serve the folder with any static host (e.g. Netlify, GitHub Pages).
-
-## Contact
-
-- Phone / WhatsApp: +971 56 936 5350
-- Email: msmotor.ae@gmail.com
-- Website: https://msmotor.ae
-- Instagram: [@msmotor.ae](https://www.instagram.com/msmotor.ae)
+Open `index.html` in a browser, or serve the folder with any static host
+(e.g. Netlify, GitHub Pages).
