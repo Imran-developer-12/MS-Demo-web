@@ -1,0 +1,1784 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="MS Motor — Mohammad Sadiq Motor Vehicle Repairing LLC. Full car service, repairs, AC, brakes, denting & painting, car wash & detailing and 24/7 breakdown assistance in Al Quoz Industrial Area 4, Dubai. Book an appointment online — call or WhatsApp +971 56 936 5350." />
+    <link rel="icon" href="data:," />
+    <title>MS Motor — Car Repair &amp; Service in Al Quoz, Dubai | Book an Appointment</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --blue-950: #051a3d;
+        --blue-900: #082a63;
+        --blue: #0b3d91;
+        --blue-hi: #1256c4;
+        --blue-soft: #e8effc;
+        --accent: #e8590c;
+        --accent-hover: #f76707;
+        --accent-lt: #ffa94d;
+        --accent-pale: #ffd8a8;
+        --accent-soft: #fff4e6;
+        --bg: #ffffff;
+        --bg-soft: #f2f6fd;
+        --panel: #ffffff;
+        --line: #d9e3f2;
+        --line-strong: #b9cbe8;
+        --ink: #152238;
+        --ink-soft: #44536e;
+        --ink-mute: #72809a;
+        --wa: #1eb85a;
+        --wa-deep: #179a4b;
+        --radius: 16px;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+      }
+      img { max-width: 100%; display: block; }
+      a { color: inherit; }
+      h1, h2, h3 { font-family: "Barlow Condensed", "Barlow", sans-serif; margin: 0; line-height: 1.08; letter-spacing: 0.01em; }
+      p { margin: 0; }
+      .wrap { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Pages (multi-page routing) ---------- */
+      .page { display: none; }
+      .page.active { display: block; }
+
+      /* ---------- Header / Navbar ---------- */
+      .site-head {
+        position: sticky; top: 0; z-index: 50;
+        box-shadow: 0 2px 14px rgba(5, 26, 61, 0.08);
+      }
+      /* Top utility bar */
+      .topbar { display: none; background: #030d21; color: #9db1d4; font-size: 13px; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+      .topbar .wrap { display: flex; align-items: center; gap: 8px 30px; min-height: 36px; }
+      .topbar span, .topbar a { display: inline-flex; align-items: center; gap: 7px; }
+      .topbar svg { width: 14px; height: 14px; color: var(--accent-lt); flex: none; }
+      .topbar a { color: #cfdef8; text-decoration: none; font-weight: 600; }
+      .topbar a:hover { color: #fff; text-decoration: underline; }
+      .topbar .tb-right { margin-left: auto; display: flex; align-items: center; gap: 8px 26px; }
+      @media (min-width: 900px) { .topbar { display: block; } }
+      /* Main bar — dark navy, like the original live site */
+      .mainbar { background: var(--blue-950); }
+      .mainbar .wrap {
+        display: flex; align-items: center; gap: 16px;
+        min-height: 78px;
+      }
+      .brand { display: flex; align-items: center; gap: 13px; text-decoration: none; margin-right: auto; min-height: 48px; color: #fff; }
+      .brand-mark {
+        width: 46px; height: 46px; flex: none; display: grid; place-items: center;
+        background: linear-gradient(145deg, var(--accent-hover), var(--accent));
+        border-radius: 12px;
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 24px;
+        letter-spacing: 0.03em; color: #fff; line-height: 1;
+        box-shadow: 0 6px 16px rgba(232, 89, 12, 0.35);
+      }
+      .foot-brand .brand-mark { background: none; box-shadow: none; border-radius: 0; }
+      .foot-brand .brand-mark svg { width: 36px; height: 36px; display: block; }
+      .foot-brand .brand-mark .gear-hole { fill: var(--blue-950); }
+      .brand-name { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 29px; text-transform: uppercase; letter-spacing: 0.05em; line-height: 1; color: #fff; }
+      .brand-name em { font-style: normal; color: var(--accent-hover); }
+      .brand-sub { display: block; font-size: 11px; color: #93a7cc; letter-spacing: 0.14em; text-transform: uppercase; margin-top: 4px; font-weight: 600; }
+      .head-nav { display: none; align-items: center; gap: 6px; }
+      .head-nav a {
+        text-decoration: none; font-weight: 600; font-size: 16px; color: #e6edfb;
+        padding: 11px 14px; border-radius: 8px; min-height: 46px; display: inline-flex; align-items: center;
+        white-space: nowrap; transition: color 0.18s ease, background 0.18s ease;
+      }
+      .head-nav a:hover { color: #fff; background: rgba(255, 255, 255, 0.09); }
+      .head-nav a.active { color: #fff; background: rgba(255, 255, 255, 0.09); box-shadow: inset 0 -3px 0 var(--accent); }
+      .head-actions { display: flex; align-items: center; gap: 10px; flex: none; margin-left: 10px; }
+      .head-call {
+        display: inline-flex; align-items: center; gap: 9px;
+        background: var(--accent); color: #fff; text-decoration: none;
+        font-weight: 700; font-size: 15.5px; padding: 12px 20px; border-radius: 10px; min-height: 48px;
+        white-space: nowrap; box-shadow: 0 8px 20px rgba(232, 89, 12, 0.3);
+        transition: background 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+      }
+      .head-call:hover { background: var(--accent-hover); transform: translateY(-1px); box-shadow: 0 12px 26px rgba(232, 89, 12, 0.38); }
+      .head-call svg { width: 17px; height: 17px; flex: none; }
+      .head-call .call-short { display: none; }
+      @media (max-width: 1239px) { .head-call .call-num { display: none; } .head-call .call-short { display: inline; } }
+      .menu-btn {
+        display: inline-flex; align-items: center; justify-content: center;
+        width: 46px; height: 46px; border-radius: 10px; flex: none;
+        background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.22);
+        color: #fff; cursor: pointer;
+      }
+      .menu-btn svg { width: 22px; height: 22px; }
+      .mobile-nav {
+        display: none; background: var(--blue-950); border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding: 12px 20px 18px;
+      }
+      .mobile-nav.open { display: block; }
+      .mobile-nav a.mnav-link {
+        display: flex; align-items: center; justify-content: space-between; min-height: 50px;
+        color: #e6edfb; text-decoration: none; font-weight: 600; font-size: 16.5px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1); padding: 4px 6px 4px 10px;
+        border-left: 3px solid transparent;
+      }
+      .mobile-nav a.mnav-link svg { width: 16px; height: 16px; color: #93a7cc; flex: none; }
+      .mobile-nav a.mnav-link.active { color: #fff; border-left-color: var(--accent); background: rgba(255, 255, 255, 0.07); }
+      .mnav-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+      .mnav-actions a {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        min-height: 50px; border-radius: 10px; text-decoration: none;
+        font-weight: 700; font-size: 15.5px; color: #fff;
+      }
+      .mnav-actions svg { width: 18px; height: 18px; flex: none; }
+      .mnav-actions .mnav-call { background: var(--accent); }
+      .mnav-actions .mnav-wa { background: var(--wa); }
+      .mnav-note { margin-top: 14px; color: #93a7cc; font-size: 13.5px; text-align: center; }
+      @media (min-width: 1080px) {
+        .head-nav { display: flex; }
+        .menu-btn { display: none; }
+        .mobile-nav { display: none !important; }
+      }
+      @media (max-width: 560px) {
+        .brand-sub { display: none; }
+        .brand-name { font-size: 23px; white-space: nowrap; }
+        .brand-mark { width: 40px; height: 40px; font-size: 21px; border-radius: 10px; }
+        .brand { gap: 10px; }
+        .head-call { font-size: 14px; padding: 10px 14px; gap: 6px; min-height: 44px; }
+        .mainbar .wrap { min-height: 64px; padding: 0 14px; gap: 10px; }
+        .head-actions { gap: 8px; margin-left: 0; }
+      }
+
+      /* ---------- Buttons ---------- */
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+        text-decoration: none; font-weight: 700; font-size: 16.5px;
+        padding: 14px 24px; border-radius: 12px; min-height: 54px;
+        border: none; cursor: pointer; font-family: inherit;
+        transition: background 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease, border-color 0.18s ease;
+      }
+      .btn svg { width: 20px; height: 20px; flex: none; }
+      .btn-accent { background: var(--accent); color: #fff; box-shadow: 0 8px 20px rgba(232, 89, 12, 0.28); }
+      .btn-accent:hover { background: var(--accent-hover); transform: translateY(-1px); box-shadow: 0 12px 26px rgba(232, 89, 12, 0.34); }
+      .btn-blue { background: var(--blue); color: #fff; box-shadow: 0 8px 20px rgba(11, 61, 145, 0.22); }
+      .btn-blue:hover { background: var(--blue-hi); transform: translateY(-1px); box-shadow: 0 12px 26px rgba(11, 61, 145, 0.28); }
+      .btn-wa { background: var(--wa); color: #fff; box-shadow: 0 8px 20px rgba(30, 184, 90, 0.25); }
+      .btn-wa:hover { background: var(--wa-deep); transform: translateY(-1px); box-shadow: 0 12px 26px rgba(30, 184, 90, 0.3); }
+      .btn-ghost { border: 1.5px solid rgba(255, 255, 255, 0.55); color: #fff; background: rgba(5, 26, 61, 0.35); }
+      .btn-ghost:hover { border-color: #fff; }
+      .btn-outline { border: 1.5px solid var(--blue); color: var(--blue); background: #fff; }
+      .btn-outline:hover { background: var(--blue-soft); }
+
+      /* ---------- Hero (home) — original live site: full-bleed workshop photo, dark gradient, left text column ---------- */
+      .hero { position: relative; overflow: hidden; color: #fff; background: var(--blue-950); }
+      .hero-photo { position: absolute; inset: 0; }
+      .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+      .hero-photo::after {
+        content: ""; position: absolute; inset: 0;
+        background: linear-gradient(90deg, rgba(3, 13, 33, 0.95) 0%, rgba(4, 18, 44, 0.87) 42%, rgba(5, 26, 61, 0.55) 68%, rgba(5, 26, 61, 0.28) 100%);
+      }
+      .hero-inner { position: relative; z-index: 2; padding: 76px 0 84px; }
+      .hero-content { max-width: 750px; }
+      .hero-badge {
+        display: inline-flex; align-items: center; gap: 9px;
+        background: rgba(4, 18, 44, 0.62); color: #eef3fd;
+        border: 1px solid rgba(255, 255, 255, 0.38);
+        font-size: 14px; font-weight: 600; letter-spacing: 0.02em;
+        padding: 9px 17px; border-radius: 999px;
+        backdrop-filter: blur(3px);
+      }
+      .hero-badge svg { width: 16px; height: 16px; color: var(--accent-hover); flex: none; }
+      .hero h1 {
+        margin-top: 26px;
+        font-size: clamp(50px, 6vw, 76px); font-weight: 700; text-transform: uppercase;
+        line-height: 1.02; letter-spacing: 0.015em; color: #fff;
+        text-shadow: 0 3px 22px rgba(2, 8, 22, 0.45);
+      }
+      .hero h1 .hl { display: block; }
+      @media (min-width: 641px) { .hero h1 .hl { white-space: nowrap; } }
+      .hero h1 .o { color: var(--accent-hover); }
+      .hero p.lede { margin-top: 22px; font-size: clamp(16.5px, 2vw, 18.5px); line-height: 1.6; color: #dde8fa; max-width: 560px; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
+      .hero .btn { min-height: 58px; padding: 15px 28px; font-size: 17px; border-radius: 12px; }
+      .hero-chips { margin-top: 38px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+      .hero-chips .chip-row { display: flex; flex-wrap: wrap; gap: 10px; }
+      .hero-chip {
+        display: inline-flex; align-items: center; min-height: 40px;
+        background: rgba(4, 18, 44, 0.66); color: #eef3fd;
+        border: 1px solid rgba(255, 255, 255, 0.34);
+        font-size: 14.5px; font-weight: 600;
+        padding: 8px 17px; border-radius: 999px; text-decoration: none;
+        backdrop-filter: blur(3px);
+        transition: border-color 0.18s ease, background 0.18s ease, transform 0.18s ease;
+      }
+      a.hero-chip:hover { border-color: var(--accent-lt); background: rgba(8, 36, 84, 0.78); transform: translateY(-1px); }
+      .hero-chip.hot { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 8px 20px rgba(232, 89, 12, 0.3); }
+      a.hero-chip.hot:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+      .hero-offer-line { margin-top: 30px; font-size: 15px; color: #c3d5f3; display: flex; flex-wrap: wrap; align-items: center; gap: 7px 11px; }
+      .hero-offer-line .hol-tag {
+        background: var(--accent); color: #fff;
+        font-size: 12px; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase;
+        padding: 4px 11px; border-radius: 999px;
+      }
+      .hero-offer-line strong { color: #fff; }
+      .hero-offer-line s { color: #8fa8d0; }
+      .hero-offer-line a { color: var(--accent-pale); font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; }
+      .hero-offer-line a:hover { text-decoration: underline; }
+      @media (max-width: 640px) {
+        .hero-photo::after {
+          background: linear-gradient(180deg, rgba(3, 13, 33, 0.93) 0%, rgba(4, 18, 44, 0.88) 55%, rgba(5, 26, 61, 0.72) 100%);
+        }
+        .hero-inner { padding: 38px 0 58px; }
+        .hero-badge { padding: 7px 15px; font-size: 13.5px; }
+        .hero h1 { font-size: clamp(40px, 11.5vw, 54px); margin-top: 16px; }
+        .hero p.lede { margin-top: 14px; font-size: 16px; line-height: 1.55; }
+        .hero-ctas { margin-top: 22px; gap: 10px; }
+        .hero .btn { min-height: 52px; padding: 12px 22px; font-size: 16px; flex: 1 1 100%; }
+        .hero-chips { margin-top: 22px; gap: 8px; }
+        .hero-chips .chip-row { gap: 8px; }
+        .hero-chip { min-height: 38px; padding: 7px 15px; font-size: 14px; }
+        .hero-offer-line { margin-top: 22px; }
+      }
+
+      /* ---------- Page banner (sub-pages) ---------- */
+      .page-banner {
+        background: linear-gradient(120deg, var(--blue-950), var(--blue-900) 60%, var(--blue));
+        color: #fff; border-bottom: 3px solid var(--accent);
+      }
+      .page-banner .wrap { padding-top: 46px; padding-bottom: 46px; }
+      .page-banner h1 { font-size: clamp(38px, 6.5vw, 58px); font-weight: 700; text-transform: uppercase; }
+      .page-banner h1 .accent { color: var(--accent-lt); }
+      .page-banner p { margin-top: 10px; color: #cfdef8; font-size: 17px; max-width: 640px; }
+      .crumbs { font-size: 13.5px; font-weight: 600; color: #9db9e8; margin-bottom: 12px; letter-spacing: 0.04em; text-transform: uppercase; }
+      .crumbs a { color: #cfdef8; text-decoration: none; }
+      .crumbs a:hover { text-decoration: underline; }
+
+      /* ---------- Fact strip ---------- */
+      .fact-strip { background: #fff; color: var(--ink); border-bottom: 1px solid var(--line); }
+      .fact-strip .wrap {
+        display: flex; flex-wrap: wrap; gap: 10px 36px;
+        padding-top: 15px; padding-bottom: 15px;
+      }
+      .fact-strip span { display: inline-flex; align-items: center; gap: 9px; font-weight: 700; font-size: 15px; }
+      .fact-strip svg { width: 18px; height: 18px; flex: none; color: var(--accent); }
+
+      /* ---------- Sections ---------- */
+      section { padding: 72px 0; }
+      .sec-head { max-width: 680px; margin-bottom: 36px; }
+      .sec-head h2 { font-size: clamp(32px, 5.5vw, 44px); font-weight: 700; text-transform: uppercase; color: var(--blue-900); }
+      .sec-head h2 .accent { color: var(--accent); }
+      .sec-head p { margin-top: 12px; color: var(--ink-soft); font-size: 16.5px; }
+      .band-soft { background: var(--bg-soft); }
+      .band-blue { background: var(--blue-900); color: #fff; }
+      .band-blue .sec-head h2 { color: #fff; }
+      .band-blue .sec-head p { color: #cfdef8; }
+
+      /* ---------- Category tiles (home) ---------- */
+      .cat-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+      @media (min-width: 640px) { .cat-grid { grid-template-columns: 1fr 1fr; } }
+      @media (min-width: 980px) { .cat-grid { grid-template-columns: 1fr 1fr 1fr 1fr; } }
+      .cat-tile {
+        border-radius: var(--radius); overflow: hidden; text-decoration: none;
+        border: 1px solid var(--line); background: #fff; display: flex; flex-direction: column;
+        box-shadow: 0 4px 14px rgba(8, 42, 99, 0.05);
+        transition: box-shadow 0.22s ease, border-color 0.22s ease, transform 0.22s ease;
+      }
+      .cat-tile:hover { border-color: var(--line-strong); box-shadow: 0 16px 32px rgba(8, 42, 99, 0.13); transform: translateY(-3px); }
+      .cat-tile .tile-photo { aspect-ratio: 16 / 10; overflow: hidden; }
+      .cat-tile .tile-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+      .cat-tile:hover .tile-photo img { transform: scale(1.045); }
+      .cat-tile .tile-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 5px; flex: 1; }
+      .cat-tile h3 { font-size: 21px; font-weight: 600; text-transform: uppercase; color: var(--blue-900); }
+      .cat-tile p { color: var(--ink-soft); font-size: 14.5px; flex: 1; }
+      .cat-tile .tile-link { color: var(--accent); font-weight: 700; font-size: 14.5px; display: inline-flex; align-items: center; gap: 6px; margin-top: 6px; }
+      .cat-tile .tile-link svg { width: 15px; height: 15px; }
+
+      /* ---------- Services page: category rows ---------- */
+      .svc-cat { padding: 54px 0; }
+      .svc-cat.alt { background: var(--bg-soft); }
+      .svc-cat-row { display: grid; grid-template-columns: 1fr; gap: 28px; align-items: start; }
+      @media (min-width: 920px) {
+        .svc-cat-row { grid-template-columns: 5fr 7fr; gap: 44px; }
+        .svc-cat.flip .svc-cat-row { grid-template-columns: 7fr 5fr; }
+        .svc-cat.flip .svc-photo { order: 2; }
+      }
+      .svc-photo { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); box-shadow: 0 12px 28px rgba(8, 42, 99, 0.09); }
+      .svc-photo img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 3; }
+      .svc-cat-head { margin-bottom: 8px; }
+      .svc-cat-head h2 { font-size: clamp(29px, 4.5vw, 38px); font-weight: 700; text-transform: uppercase; color: var(--blue-900); }
+      .svc-cat-head h2 .accent { color: var(--accent); }
+      .svc-cat-head p { margin-top: 8px; color: var(--ink-soft); font-size: 16px; }
+      .svc-item { padding: 18px 0; border-bottom: 1px solid var(--line); }
+      .svc-item:last-of-type { border-bottom: none; }
+      .svc-item h3 { font-size: 22px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.02em; color: var(--ink); display: flex; align-items: center; gap: 10px; }
+      .svc-item h3 .tick {
+        width: 24px; height: 24px; flex: none; border-radius: 50%;
+        background: var(--accent); color: #fff; display: grid; place-items: center;
+      }
+      .svc-item h3 .tick svg { width: 13px; height: 13px; }
+      .svc-item p { color: var(--ink-soft); font-size: 15.5px; margin-top: 6px; max-width: 560px; }
+      .svc-item a.book-link {
+        display: inline-flex; align-items: center; gap: 7px; margin-top: 8px;
+        color: var(--accent); font-weight: 700; font-size: 15px; text-decoration: none; min-height: 36px;
+      }
+      .svc-item a.book-link:hover { text-decoration: underline; }
+      .svc-item a.book-link svg { width: 16px; height: 16px; }
+
+      /* ---------- Offers ---------- */
+      .offer-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+      @media (min-width: 860px) { .offer-grid { grid-template-columns: repeat(3, 1fr); } }
+      .offer {
+        border-radius: var(--radius); padding: 28px 24px;
+        background: #fff; border: 1px solid var(--line);
+        display: flex; flex-direction: column; gap: 10px;
+        box-shadow: 0 4px 14px rgba(8, 42, 99, 0.05);
+      }
+      .offer.featured { background: var(--blue-900); border-color: var(--blue-900); color: #fff; }
+      .offer-tag {
+        align-self: flex-start; font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+        border: 1px solid var(--line-strong); color: var(--blue);
+        padding: 5px 11px; border-radius: 999px;
+      }
+      .offer.featured .offer-tag { background: var(--accent); border-color: var(--accent); color: #fff; }
+      .offer h3 { font-size: 25px; font-weight: 600; text-transform: uppercase; color: var(--blue-900); }
+      .offer.featured h3 { color: #fff; }
+      .offer .price { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 46px; line-height: 1; color: var(--blue-900); }
+      .offer.featured .price { color: #fff; }
+      .offer .price small { font-size: 19px; font-weight: 600; color: var(--ink-mute); text-decoration: line-through; margin-left: 8px; }
+      .offer.featured .price small { color: #b9cdf2; }
+      .offer p { color: var(--ink-soft); font-size: 15.5px; flex: 1; }
+      .offer.featured p { color: #d7e4fa; }
+      .offer .valid { font-size: 13.5px; font-weight: 600; color: var(--ink-mute); }
+      .offer.featured .valid { color: #b9cdf2; }
+      .offer a {
+        display: inline-flex; align-items: center; gap: 7px; margin-top: 4px;
+        font-weight: 700; font-size: 15px; text-decoration: none; min-height: 36px; color: var(--accent);
+      }
+      .offer.featured a { color: var(--accent-pale); }
+      .offer a:hover { text-decoration: underline; }
+      .offer a svg { width: 16px; height: 16px; }
+      .offer-hero { display: grid; grid-template-columns: 1fr; gap: 0; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); margin-bottom: 16px; box-shadow: 0 12px 28px rgba(8, 42, 99, 0.10); }
+      @media (min-width: 860px) { .offer-hero { grid-template-columns: 1fr 1fr; } }
+      .offer-hero .oh-photo img { width: 100%; height: 100%; object-fit: cover; min-height: 240px; }
+      .offer-hero .oh-body { background: var(--blue-900); color: #fff; padding: 34px 30px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+      .offer-hero .offer-tag { background: var(--accent); border-color: var(--accent); color: #fff; }
+      .offer-hero .oh-body h3 { font-size: 32px; font-weight: 700; text-transform: uppercase; }
+      .offer-hero .price { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 58px; line-height: 1; }
+      .offer-hero .price small { font-size: 22px; font-weight: 600; color: #b9cdf2; text-decoration: line-through; margin-left: 10px; }
+      .offer-hero p { color: #d7e4fa; font-size: 16px; }
+      .offer-hero .valid { font-size: 14px; font-weight: 600; color: #b9cdf2; }
+      .offer-hero a.claim { color: #fff; background: var(--accent); text-decoration: none; font-weight: 700; padding: 13px 22px; border-radius: 10px; display: inline-flex; align-items: center; gap: 8px; min-height: 50px; margin-top: 4px; }
+      .offer-hero a.claim:hover { background: var(--accent-hover); }
+      .offer-hero a.claim svg { width: 17px; height: 17px; }
+      .incl-list { list-style: none; margin: 2px 0 0; padding: 0; display: grid; gap: 7px; }
+      .incl-list li { display: flex; align-items: center; gap: 9px; font-size: 15.5px; font-weight: 600; }
+      .incl-list .incl-tick {
+        width: 21px; height: 21px; flex: none; border-radius: 50%;
+        background: var(--accent); color: #fff; display: grid; place-items: center;
+      }
+      .incl-list .incl-tick svg { width: 12px; height: 12px; }
+      .offer .incl-list li { color: var(--ink-soft); font-weight: 500; }
+
+      /* ---------- Why us ---------- */
+      .why-grid { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; }
+      @media (min-width: 900px) { .why-grid { grid-template-columns: 1fr 1fr; gap: 52px; } }
+      .why-photo { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); box-shadow: 0 12px 28px rgba(8, 42, 99, 0.09); }
+      .why-photo img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 3; }
+      .why-list { list-style: none; margin: 26px 0 0; padding: 0; display: grid; gap: 20px; }
+      .why-list li { display: flex; gap: 14px; }
+      .why-tick {
+        width: 30px; height: 30px; flex: none; border-radius: 50%;
+        background: var(--accent); color: #fff; display: grid; place-items: center; margin-top: 2px;
+      }
+      .why-tick svg { width: 16px; height: 16px; }
+      .why-list h3 { font-size: 21px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.02em; color: var(--blue-900); }
+      .why-list p { color: var(--ink-soft); font-size: 15.5px; margin-top: 3px; }
+
+      /* ---------- Steps ---------- */
+      .steps { display: grid; gap: 16px; margin-top: 26px; }
+      @media (min-width: 860px) { .steps.cols { grid-template-columns: repeat(3, 1fr); } }
+      .step { border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; background: #fff; box-shadow: 0 4px 14px rgba(8, 42, 99, 0.05); }
+      .band-soft .step { background: #fff; }
+      .step-num { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 30px; color: var(--accent); line-height: 1; }
+      .step h3 { font-size: 20px; font-weight: 600; text-transform: uppercase; margin-top: 8px; color: var(--blue-900); }
+      .step p { color: var(--ink-soft); font-size: 15px; margin-top: 5px; }
+
+      /* ---------- About ---------- */
+      .about-grid { display: grid; grid-template-columns: 1fr; gap: 32px; }
+      @media (min-width: 900px) { .about-grid { grid-template-columns: 1.35fr 1fr; gap: 52px; } }
+      .about-copy p { color: var(--ink-soft); font-size: 16.5px; margin-top: 14px; }
+      .about-copy p strong { color: var(--ink); }
+      .about-facts {
+        background: var(--blue-900); color: #fff; border-radius: var(--radius);
+        padding: 26px 24px; align-self: start;
+      }
+      .about-facts h3 { font-size: 21px; font-weight: 600; text-transform: uppercase; margin-bottom: 14px; }
+      .about-facts dl { margin: 0; display: grid; gap: 13px; }
+      .about-facts .row { display: grid; gap: 2px; }
+      .about-facts dt { font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-pale); }
+      .about-facts dd { margin: 0; color: #fff; font-size: 15.5px; font-weight: 600; }
+      .about-facts dd a { color: #fff; text-decoration: none; }
+      .about-facts dd a:hover { color: var(--accent-pale); text-decoration: underline; }
+      .hours-table { width: 100%; border-collapse: collapse; font-size: 15.5px; }
+      .hours-table td { padding: 9px 4px; border-bottom: 1px solid var(--line); color: var(--ink-soft); }
+      .hours-table td:last-child { text-align: right; font-weight: 700; color: var(--ink); }
+      .hours-table tr:last-child td { border-bottom: none; }
+      .do-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+      @media (min-width: 640px) { .do-grid { grid-template-columns: 1fr 1fr; } }
+      @media (min-width: 980px) { .do-grid { grid-template-columns: repeat(4, 1fr); } }
+      .do-item {
+        border: 1px solid var(--line); border-radius: var(--radius); padding: 18px;
+        background: #fff; text-decoration: none; display: block;
+        box-shadow: 0 4px 14px rgba(8, 42, 99, 0.05);
+        transition: box-shadow 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+      }
+      .do-item:hover { border-color: var(--line-strong); box-shadow: 0 12px 26px rgba(8, 42, 99, 0.12); transform: translateY(-2px); }
+      .do-item h3 { font-size: 19px; font-weight: 600; text-transform: uppercase; color: var(--blue-900); }
+      .do-item p { color: var(--ink-soft); font-size: 14.5px; margin-top: 4px; }
+
+      /* ---------- Booking form ---------- */
+      .book-grid { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: start; }
+      @media (min-width: 940px) { .book-grid { grid-template-columns: 1fr 1.25fr; gap: 48px; } }
+      .book-form {
+        background: #fff; border: 1px solid var(--line-strong); border-radius: var(--radius);
+        padding: 28px 24px; box-shadow: 0 10px 30px rgba(8, 42, 99, 0.08);
+      }
+      .book-form h3 { font-size: 26px; font-weight: 600; text-transform: uppercase; color: var(--blue-900); }
+      .book-form > p { color: var(--ink-soft); font-size: 15px; margin-top: 8px; }
+      .form-grid { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 20px; }
+      @media (min-width: 560px) {
+        .form-grid { grid-template-columns: 1fr 1fr; }
+        .form-grid .full { grid-column: 1 / -1; }
+      }
+      .field { display: grid; gap: 6px; }
+      .field label { font-size: 13.5px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-soft); }
+      .field label .req { color: var(--accent); }
+      .field input, .field select, .field textarea {
+        width: 100%; min-height: 50px; padding: 12px 14px;
+        background: #fff; border: 1px solid var(--line-strong); border-radius: 9px;
+        color: var(--ink); font: inherit; font-size: 16px;
+      }
+      .field textarea { min-height: 84px; resize: vertical; }
+      .field input:focus, .field select:focus, .field textarea:focus {
+        outline: 2px solid var(--blue); outline-offset: 1px; border-color: var(--blue);
+      }
+      .form-note { color: var(--ink-mute); font-size: 13.5px; margin-top: 14px; }
+      .form-error { display: none; color: var(--accent); font-size: 14.5px; font-weight: 600; margin-top: 12px; }
+      .book-form .btn { width: 100%; margin-top: 18px; }
+
+      /* ---------- Contact ---------- */
+      .contact-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+      @media (min-width: 640px) { .contact-grid { grid-template-columns: 1fr 1fr; } }
+      @media (min-width: 1020px) { .contact-grid { grid-template-columns: repeat(4, 1fr); } }
+      .contact-card {
+        background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 24px 22px; display: flex; flex-direction: column; gap: 8px;
+        box-shadow: 0 4px 14px rgba(8, 42, 99, 0.05);
+      }
+      .contact-icon {
+        width: 50px; height: 50px; border-radius: 12px;
+        background: var(--blue-soft); color: var(--blue);
+        display: grid; place-items: center; margin-bottom: 2px;
+      }
+      .contact-icon svg { width: 26px; height: 26px; }
+      .contact-card h3 { font-size: 21px; font-weight: 600; text-transform: uppercase; color: var(--blue-900); }
+      .contact-card p { color: var(--ink-soft); font-size: 15px; }
+      .contact-card .big { color: var(--ink); font-size: 18.5px; font-weight: 700; overflow-wrap: anywhere; }
+      .contact-card a.action {
+        margin-top: auto; padding-top: 10px;
+        display: inline-flex; align-items: center; gap: 7px;
+        color: var(--accent); font-weight: 700; font-size: 15px; text-decoration: none; min-height: 36px;
+      }
+      .contact-card a.action:hover { text-decoration: underline; }
+      .contact-card a.action svg { width: 16px; height: 16px; }
+      .follow-row {
+        margin-top: 16px; background: var(--blue-900); color: #fff; border-radius: var(--radius);
+        padding: 26px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px;
+      }
+      .follow-row .fr-copy { flex: 1; min-width: 240px; }
+      .follow-row h3 { font-size: 23px; font-weight: 600; text-transform: uppercase; }
+      .follow-row p { color: #cfdef8; font-size: 15px; margin-top: 5px; }
+      .follow-row p strong { color: #fff; }
+
+      /* ---------- CTA band ---------- */
+      .cta-band { background: var(--blue-900); color: #fff; border-top: 3px solid var(--accent); }
+      .cta-band .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 36px; padding-top: 40px; padding-bottom: 40px; }
+      .cta-band h2 { font-size: clamp(28px, 4.5vw, 38px); font-weight: 700; text-transform: uppercase; flex: 1; min-width: 260px; }
+      .cta-band h2 .accent { color: var(--accent-lt); }
+      .cta-band p { color: #cfdef8; width: 100%; margin-top: -8px; font-size: 16px; }
+
+      /* ---------- Footer ---------- */
+      footer { background: var(--blue-950); color: #d7e4fa; padding: 48px 0 118px; }
+      @media (min-width: 760px) { footer { padding-bottom: 44px; } }
+      .foot-grid { display: flex; flex-wrap: wrap; gap: 28px 48px; }
+      .foot-brand { max-width: 340px; }
+      .foot-logo { display: inline-flex; align-items: center; gap: 10px; }
+      .foot-logo .brand-mark { width: 38px; height: 38px; }
+      .foot-logo .brand-mark svg { width: 36px; height: 36px; }
+      .foot-brand p { color: #9db9e8; font-size: 14.5px; margin-top: 10px; }
+      .foot-social { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+      .foot-social a {
+        display: inline-flex; align-items: center; gap: 8px;
+        border: 1px solid rgba(255, 255, 255, 0.3); border-radius: 9px;
+        padding: 9px 13px; font-size: 14px; font-weight: 600; color: #d7e4fa; text-decoration: none; min-height: 42px;
+      }
+      .foot-social a:hover { color: #fff; border-color: var(--accent); }
+      .foot-social svg { width: 17px; height: 17px; }
+      .foot-col h4 { font-family: "Barlow Condensed", sans-serif; font-size: 18px; text-transform: uppercase; letter-spacing: 0.05em; margin: 0 0 12px; color: #fff; }
+      .foot-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+      .foot-col a { color: #b9cdf2; text-decoration: none; font-size: 15px; display: inline-flex; align-items: center; min-height: 32px; }
+      .foot-col a:hover { color: var(--accent-pale); }
+      .foot-col li.plain { color: #b9cdf2; font-size: 15px; padding: 5px 0; }
+      .foot-bottom {
+        margin-top: 34px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.14);
+        display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between;
+        color: #9db9e8; font-size: 13.5px;
+      }
+
+      /* ---------- Sticky mobile action bar ---------- */
+      .action-bar {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+        display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px;
+        padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+        background: rgba(255, 255, 255, 0.97); border-top: 1px solid var(--line-strong);
+        backdrop-filter: blur(10px);
+      }
+      .action-bar a {
+        display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+        min-height: 52px; border-radius: 10px; text-decoration: none;
+        font-weight: 700; font-size: 15px; color: #fff;
+      }
+      .action-bar a svg { width: 19px; height: 19px; flex: none; }
+      .action-bar .ab-call { background: var(--accent); }
+      .action-bar .ab-wa { background: var(--wa); }
+      .action-bar .ab-book { background: var(--blue); }
+      @media (min-width: 760px) { .action-bar { display: none; } }
+
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { transition: none !important; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <header class="site-head">
+      <div class="topbar">
+        <div class="wrap">
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            St. No. 8, Al Quoz Industrial Area 4, Dubai
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Open Mon – Sun · 8:00 AM – 8:00 PM
+          </span>
+          <div class="tb-right">
+            <a href="mailto:msmotor.ae@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              msmotor.ae@gmail.com
+            </a>
+            <a href="https://www.instagram.com/msmotor.ae" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+              @msmotor.ae
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="mainbar">
+        <div class="wrap">
+          <a class="brand" href="#/home" aria-label="MS Motor — home">
+            <span class="brand-mark" aria-hidden="true">MS</span>
+            <span>
+              <span class="brand-name">MS <em>Motor</em></span>
+              <span class="brand-sub">Auto Repair · Al Quoz, Dubai</span>
+            </span>
+          </a>
+          <nav class="head-nav" aria-label="Main">
+            <a href="#/home" data-route="home">Home</a>
+            <a href="#/services" data-route="services">Services</a>
+            <a href="#/about" data-route="about">Why Us</a>
+            <a href="#/offers" data-route="offers">Offers</a>
+            <a href="#/contact" data-route="contact">Contact</a>
+            <a href="#/book" data-route="book">Book Appointment</a>
+          </nav>
+          <div class="head-actions">
+            <a class="head-call" href="tel:+971569365350" aria-label="Call MS Motor on +971 56 936 5350">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span class="call-num">+971 56 936 5350</span><span class="call-short">Call</span>
+            </a>
+            <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+        <a class="mnav-link" href="#/home" data-route="home">Home <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+        <a class="mnav-link" href="#/services" data-route="services">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+        <a class="mnav-link" href="#/offers" data-route="offers">Offers <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+        <a class="mnav-link" href="#/about" data-route="about">About <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+        <a class="mnav-link" href="#/contact" data-route="contact">Contact <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+        <a class="mnav-link" href="#/book" data-route="book">Book Appointment <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+        <div class="mnav-actions">
+          <a class="mnav-call" href="tel:+971569365350">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call Us
+          </a>
+          <a class="mnav-wa" href="https://wa.me/971569365350?text=Hello%20MS%20Motor%2C%20I%27d%20like%20to%20book%20my%20car%20in." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+        <p class="mnav-note">Open Mon – Sun · 8:00 AM – 8:00 PM · 24/7 breakdown assistance</p>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- ================= HOME PAGE ================= -->
+      <div class="page" id="page-home" data-title="MS Motor — Car Repair &amp; Service in Al Quoz, Dubai | Book an Appointment">
+
+        <div class="hero">
+          <div class="hero-photo" aria-hidden="true">
+            <img src="assets/hero.jpg" alt="" />
+          </div>
+          <div class="wrap hero-inner">
+            <div class="hero-content">
+              <span class="hero-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                Al Quoz Industrial Area 4, Dubai
+              </span>
+              <h1><span class="hl">Your car, <span class="o">fixed</span></span><span class="hl"><span class="o">right</span> in Al Quoz</span></h1>
+              <p class="lede">MS Motor — Mohammad Sadiq Motor Vehicle Repairing. Servicing, repairs and bodywork for your car, with 24/7 roadside assistance when you need help on the road.</p>
+              <div class="hero-ctas">
+                <a class="btn btn-wa" href="https://wa.me/971569365350?text=Hello%20MS%20Motor%2C%20I%27d%20like%20to%20book%20my%20car%20in." target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                  Book on WhatsApp
+                </a>
+                <a class="btn btn-accent" href="tel:+971569365350">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  Call +971 56 936 5350
+                </a>
+              </div>
+              <div class="hero-chips" aria-label="Popular services">
+                <div class="chip-row">
+                  <a class="hero-chip" href="#/services:cat-servicing">Car Service</a>
+                  <a class="hero-chip" href="#/services:cat-ac">AC Repair</a>
+                  <a class="hero-chip" href="#/services:cat-brakes">Brakes</a>
+                  <a class="hero-chip" href="#/services:cat-bodywork">Denting &amp; Painting</a>
+                  <a class="hero-chip" href="#/services:cat-electrical">Electrical</a>
+                </div>
+                <div class="chip-row">
+                  <a class="hero-chip hot" href="#/services:cat-roadside">24/7 Roadside Assistance</a>
+                </div>
+              </div>
+              <p class="hero-offer-line">
+                <span class="hol-tag">25% Off · Limited Offer</span>
+                <span>Minor Car Service — <strong>AED 150</strong> <s>AED 200</s></span>
+                <a href="#/offers">See the offer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:14px;height:14px;vertical-align:-2px;"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="fact-strip">
+          <div class="wrap">
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              Open 7 days · 8:00 AM – 8:00 PM
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>
+              Free pickup &amp; delivery — home or office
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
+              24/7 breakdown &amp; towing
+            </span>
+          </div>
+        </div>
+
+        <!-- Service categories -->
+        <section>
+          <div class="wrap">
+            <div class="sec-head">
+              <h2>What we <span class="accent">do</span></h2>
+              <p>Eight workshops in one — servicing, repairs, electrics, bodywork and detailing, all under one roof in Al Quoz. Pick a category to see the full services and book.</p>
+            </div>
+            <div class="cat-grid">
+              <a class="cat-tile" href="#/services:cat-servicing">
+                <span class="tile-photo"><img src="assets/oil.jpg" alt="Mechanic draining old engine oil from a car raised on a lift" loading="lazy" /></span>
+                <span class="tile-body">
+                  <h3>Servicing &amp; Maintenance</h3>
+                  <p>Minor and major services — oil, filters, brakes checked and a full vehicle inspection.</p>
+                  <span class="tile-link">See services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+                </span>
+              </a>
+              <a class="cat-tile" href="#/services:cat-engine">
+                <span class="tile-photo"><img src="assets/engine.jpg" alt="Mechanic repairing a car engine with the bonnet open" loading="lazy" /></span>
+                <span class="tile-body">
+                  <h3>Engine &amp; Mechanical</h3>
+                  <p>Mechanical repairs, engine and gearbox work — diagnosed properly and fixed right.</p>
+                  <span class="tile-link">See services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+                </span>
+              </a>
+              <a class="cat-tile" href="#/services:cat-brakes">
+                <span class="tile-photo"><img src="assets/brakes.jpeg" alt="Mechanic holding a new brake disc and pad at a workbench" loading="lazy" /></span>
+                <span class="tile-body">
+                  <h3>Brakes, Suspension &amp; Wheels</h3>
+                  <p>Brakes, clutch, suspension and precision wheel alignment for a safe, straight drive.</p>
+                  <span class="tile-link">See services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+                </span>
+              </a>
+              <a class="cat-tile" href="#/services:cat-electrical">
+                <span class="tile-photo"><img src="assets/diagnostics.jpg" alt="Technician running computer diagnostics on a car engine with a laptop and scanner" loading="lazy" /></span>
+                <span class="tile-body">
+                  <h3>Electrical &amp; Diagnostics</h3>
+                  <p>Electrical faults, computer scanning, alternator and starter motor repairs.</p>
+                  <span class="tile-link">See services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+                </span>
+              </a>
+              <a class="cat-tile" href="#/services:cat-ac">
+                <span class="tile-photo"><img src="assets/ac.jpg" alt="Mechanic servicing a car air conditioning system with gauges and hoses" loading="lazy" /></span>
+                <span class="tile-body">
+                  <h3>AC Service &amp; Repair</h3>
+                  <p>AC diagnosis, gas refill and repair — ice-cold air for Dubai's heat.</p>
+                  <span class="tile-link">See services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+                </span>
+              </a>
+              <a class="cat-tile" href="#/services:cat-bodywork">
+                <span class="tile-photo"><img src="assets/paint.jpg" alt="Painter spray-painting a car inside a professional paint booth" loading="lazy" /></span>
+                <span class="tile-body">
+                  <h3>Denting &amp; Painting</h3>
+                  <p>Dent removal, body work and paintwork that brings your car back to a clean finish.</p>
+                  <span class="tile-link">See services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+                </span>
+              </a>
+              <a class="cat-tile" href="#/services:cat-detailing">
+                <span class="tile-photo"><img src="assets/detailing.jpg" alt="Detailer machine-polishing the glossy black paint of a car" loading="lazy" /></span>
+                <span class="tile-body">
+                  <h3>Wash &amp; Detailing</h3>
+                  <p>Car wash and detailing inside and out — packages starting from just AED 25.</p>
+                  <span class="tile-link">See services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+                </span>
+              </a>
+              <a class="cat-tile" href="#/services:cat-roadside">
+                <span class="tile-photo"><img src="assets/towing.jpg" alt="Flatbed tow truck loading a car for recovery" loading="lazy" /></span>
+                <span class="tile-body">
+                  <h3>Breakdown &amp; Towing</h3>
+                  <p>24/7 roadside assistance, car towing and a mobile service that comes to you.</p>
+                  <span class="tile-link">See services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+                </span>
+              </a>
+            </div>
+            <div style="margin-top:28px;">
+              <a class="btn btn-blue" href="#/services">See All Services in Detail</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Featured offer -->
+        <section class="band-soft" style="padding-top:56px; padding-bottom:56px;">
+          <div class="wrap">
+            <div class="offer-hero" style="margin-bottom:0;">
+              <div class="oh-photo"><img src="assets/oil.jpg" alt="Mechanic performing an oil change service under a raised car" loading="lazy" /></div>
+              <div class="oh-body">
+                <span class="offer-tag">25% Off · Limited Offer</span>
+                <h3>Minor Car Service</h3>
+                <p class="price">AED 150<small>AED 200</small></p>
+                <p>Engine oil change plus a general inspection of your car — everything in our Minor Service at a special price.</p>
+                <ul class="incl-list" aria-label="What's included">
+                  <li><span class="incl-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Engine oil change</li>
+                  <li><span class="incl-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>General vehicle inspection</li>
+                  <li><span class="incl-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Free pickup &amp; delivery available</li>
+                </ul>
+                <span class="valid">Valid till 30 December 2026</span>
+                <a class="claim" href="#/book" data-service="Minor Service">Claim this offer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Why choose us -->
+        <section>
+          <div class="wrap">
+            <div class="why-grid">
+              <div class="why-photo">
+                <img src="assets/workshop.jpg" alt="A mechanic in the MS Motor workshop repairing a car engine with a power drill" loading="lazy" />
+              </div>
+              <div>
+                <div class="sec-head" style="margin-bottom:0;">
+                  <h2>Why choose <span class="accent">MS Motor</span></h2>
+                </div>
+                <ul class="why-list">
+                  <li>
+                    <span class="why-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                    <div>
+                      <h3>Free pickup &amp; delivery</h3>
+                      <p>We collect your car from your home or office, repair it at the workshop, and deliver it back — you don't need to come to us.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="why-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                    <div>
+                      <h3>Everything under one roof</h3>
+                      <p>Servicing, mechanical and electrical repairs, AC, brakes, denting &amp; painting, wash &amp; detailing in a single workshop — no running between garages.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="why-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                    <div>
+                      <h3>Help around the clock</h3>
+                      <p>Our 24/7 breakdown assistance and towing mean a breakdown never leaves you stranded — call any time, day or night.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="why-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                    <div>
+                      <h3>Open every day</h3>
+                      <p>We're open Monday to Sunday, 8:00 AM to 8:00 PM — including weekends, so your car fits around your schedule.</p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- How booking works -->
+        <section class="band-soft">
+          <div class="wrap">
+            <div class="sec-head">
+              <h2>Book in <span class="accent">three steps</span></h2>
+              <p>No queues, no phone tag. Your appointment goes straight to the workshop on WhatsApp.</p>
+            </div>
+            <div class="steps cols" style="margin-top:0;">
+              <div class="step">
+                <span class="step-num">01</span>
+                <h3>Fill the form</h3>
+                <p>Tell us your car, the service you need and the date and time that suit you — it takes under a minute.</p>
+              </div>
+              <div class="step">
+                <span class="step-num">02</span>
+                <h3>Send on WhatsApp</h3>
+                <p>Your booking opens in WhatsApp ready to send to <strong>+971 56 936 5350</strong> — just press send and we'll confirm your slot.</p>
+              </div>
+              <div class="step">
+                <span class="step-num">03</span>
+                <h3>Drop off — or we collect</h3>
+                <p>Bring your car to Al Quoz, or ask for free pickup from your home or office and delivery back when it's done.</p>
+              </div>
+            </div>
+            <div style="margin-top:28px; display:flex; flex-wrap:wrap; gap:12px;">
+              <a class="btn btn-accent" href="#/book">Book an Appointment</a>
+              <a class="btn btn-outline" href="#/about">More About the Workshop</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact call-to-action -->
+        <div class="cta-band">
+          <div class="wrap">
+            <h2>Ready when <span class="accent">your car is</span></h2>
+            <p>Call, WhatsApp or book online — open every day 8:00 AM – 8:00 PM in Al Quoz Industrial Area 4, with 24/7 breakdown assistance.</p>
+            <a class="btn btn-accent" href="tel:+971569365350">Call +971 56 936 5350</a>
+            <a class="btn btn-wa" href="https://wa.me/971569365350?text=Hello%20MS%20Motor%2C%20I%27d%20like%20to%20book%20my%20car%20in." target="_blank" rel="noopener">WhatsApp Us</a>
+            <a class="btn btn-ghost" href="#/contact">Visit the Workshop</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ================= SERVICES PAGE ================= -->
+      <div class="page" id="page-services" data-title="Our Services — MS Motor | Car Repair &amp; Service in Al Quoz, Dubai">
+        <div class="page-banner">
+          <div class="wrap">
+            <p class="crumbs"><a href="#/home">Home</a> · Services</p>
+            <h1>Our <span class="accent">services</span></h1>
+            <p>Everything your car needs under one roof in Al Quoz — servicing, mechanical and electrical repairs, bodywork, detailing and emergency help on the road.</p>
+          </div>
+        </div>
+
+        <!-- Servicing & Maintenance -->
+        <div class="svc-cat" id="cat-servicing">
+          <div class="wrap">
+            <div class="svc-cat-row">
+              <div class="svc-photo"><img src="assets/oil.jpg" alt="Mechanic draining old engine oil from a car raised on a lift" loading="lazy" /></div>
+              <div>
+                <div class="svc-cat-head">
+                  <h2>Servicing &amp; <span class="accent">maintenance</span></h2>
+                  <p>Regular servicing is what keeps a car reliable in Dubai's heat and dust. Both services include a general inspection, and our Minor Service is on offer right now — AED 150 instead of AED 200.</p>
+                </div>
+                <div class="svc-item">
+                  <h3><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Minor Service</h3>
+                  <p>Engine oil and filter change with a general inspection of your car — the routine service that keeps everything running smoothly.</p>
+                  <a class="book-link" href="#/book" data-service="Minor Service">Book this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+                <div class="svc-item">
+                  <h3><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Major Service</h3>
+                  <p>A complete service — engine oil and all filters changed, brake inspection and a full vehicle checkup from bumper to bumper.</p>
+                  <a class="book-link" href="#/book" data-service="Major Service">Book this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Engine & Mechanical -->
+        <div class="svc-cat alt flip" id="cat-engine">
+          <div class="wrap">
+            <div class="svc-cat-row">
+              <div class="svc-photo"><img src="assets/engine.jpg" alt="Mechanic repairing a car engine with the bonnet open" loading="lazy" /></div>
+              <div>
+                <div class="svc-cat-head">
+                  <h2>Engine &amp; <span class="accent">mechanical</span></h2>
+                  <p>From a strange noise under the bonnet to a full engine overhaul — mechanical faults are diagnosed first, then repaired properly.</p>
+                </div>
+                <div class="svc-item">
+                  <h3><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Mechanical Repairs</h3>
+                  <p>General mechanical diagnosis and repair for all makes — strange noises, leaks, worn parts and everything in between.</p>
+                  <a class="book-link" href="#/book" data-service="Mechanical Repairs">Book this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+                <div class="svc-item">
+                  <h3><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Engine &amp; Gearbox Repairs</h3>
+                  <p>Engine and gearbox diagnosis, repair and overhaul — from loss of power and rough running to gear shifting problems.</p>
+                  <a class="book-link" href="#/book" data-service="Engine & Gearbox Repairs">Book this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Brakes, Suspension & Wheels -->
+        <div class="svc-cat" id="cat-brakes">
+          <div class="wrap">
+            <div class="svc-cat-row">
+              <div class="svc-photo"><img src="assets/brakes.jpeg" alt="Mechanic holding a new brake disc and pad at a workbench in the workshop" loading="lazy" /></div>
+              <div>
+                <div class="svc-cat-head">
+                  <h2>Brakes, suspension <span class="accent">&amp; wheels</span></h2>
+                  <p>The parts that keep you safe and in control — brakes that stop properly, suspension that rides smoothly and wheels that run true.</p>
+                </div>
+                <div class="svc-item">
+                  <h3><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Brake &amp; Clutch Repair</h3>
+                  <p>Brake pads, discs and full brake system repairs, plus clutch repair and replacement — so your car stops and drives safely.</p>
+                  <a class="book-link" href="#/book" data-service="Brake & Clutch Repair">Book this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+                <div class="svc-item">
+                  <h3><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Brake &amp; Suspension</h3>
+                  <p>Suspension checks and repairs — shocks, struts and steering components — for a smooth, stable and safe ride.</p>
+                  <a class="book-link" href="#/book" data-service="Brake & Suspension">Book this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+                <div class="svc-item">
+                  <h3><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Wheel Alignment</h3>
+                  <p>Precision wheel alignment to stop uneven tyre wear, pulling to one side and a crooked steering wheel.</p>
+                  <a class="book-link" href="#/book" data-service="Wheel Alignment">Book this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Electrical & Diagnostics -->
+        <div class="svc-cat alt flip" id="cat-electrical">
+          <div class="wrap">
+            <div class="svc-cat-row">
+              <div class="svc-photo"><img src="assets/diagnostics.jpg" alt="Technician running computer diagnostics on a car engine with a laptop and scanner" loading="lazy" /></div>
+              <div>
+                <div class="svc-cat-head">
+                  <h2>Electrical &amp; <span class="accent">diagnostics</span></h2>
+                  <p>Modern cars are computers on wheels. We trace electrical faults and scan the car's systems to find the real cause — not guesswork.</p>
+                </div>
+                <div class="svc-item">
+                  <h3><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Electrical Repairs</h3>
+                  <p>Car electrical faults traced and fixed — wiring, lights, sensors and warning lights diagnosed properly, not guessed.</p>
+                  <a class="book-link" href="#/book" data-service="Electrical Repairs">Book this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+                <div class="svc-item">
+                  <h3><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Computer Diagnostics</h3>
+                  <p>Dealer-level computer scanning to find faults fast — warning lights, engine issues and electronic problems pinpointed accurately.</p>
+                  <a class="book-link" href="#/book" data-service="Computer Diagnostics">Book this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+                <div class="svc-item">
+                  <h3><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Alternator &amp; Starter Motor</h3>
+                  <p>Alternator and starter motor testing, repair and replacement — the fix when your car clicks, cranks slowly or won't start at all.</p>
+                  <a class="book-link" href="#/book" data-service="Alternator & Starter Motor Repairs">Book this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AC Service & Repair -->
+        <div class="svc-cat" id="cat-ac">
+          <div class="wrap">
+            <div class="svc-cat-row">
+              <div class="svc-photo"><img src="assets/ac.jpg" alt="Mechanic servicing a car air conditioning system with gauges and hoses" loading="lazy" /></div>
+              <div>
+                <div class="svc-cat-head">
+                  <h2>AC service <span class="accent">&amp; repair</span></h2>
+                  <p>In Dubai, air conditioning isn't a luxury — it's survival. We find out why yours isn't cold and put it right.</p>
+                </div>
+                <div class="svc-item">
+                  <h3><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>AC Service &amp; Repair</h3>
+                  <p>Air conditioning diagnosis, gas refill and repair to keep your cabin ice-cold — essential for driving in Dubai's heat.</p>
+                  <a class="book-link" href="#/book" data-service="AC Service & Repair">Book this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Battery & Tyres -->
+        <div class="svc-cat alt flip" id="cat-battery">
+          <div class="wrap">
+            <div class="svc-cat-row">
+              <div class="svc-photo"><img src="assets/battery.jpg" alt="Mechanic fitting a new car battery into an engine bay" loading="lazy" /></div>
+              <div>
+                <div class="svc-cat-head">
+                  <h2>Battery <span class="accent">&amp; tyres</span></h2>
+                  <p>The two things that most often leave drivers stranded — checked, tested and replaced before they let you down.</p>
+                </div>
+                <div class="svc-item">
+                  <h3><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Battery Replacement</h3>
+                  <p>Car won't start? Battery testing and fast replacement so you're back on the road without the wait.</p>
+                  <a class="book-link" href="#/book" data-service="Battery Replacement">Book this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+                <div class="svc-item">
+                  <h3><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Battery &amp; Tyre Services</h3>
+                  <p>Battery health checks and tyre services — pressure, wear and condition checked so you drive safely and avoid surprises.</p>
+                  <a class="book-link" href="#/book" data-service="Battery & Tyre Services">Book this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Denting & Painting -->
+        <div class="svc-cat" id="cat-bodywork">
+          <div class="wrap">
+            <div class="svc-cat-row">
+              <div class="svc-photo"><img src="assets/paint.jpg" alt="Painter spray-painting a car inside a professional paint booth" loading="lazy" /></div>
+              <div>
+                <div class="svc-cat-head">
+                  <h2>Denting, painting <span class="accent">&amp; body work</span></h2>
+                  <p>Knocks, dents and scratches happen. Our body shop brings the panels and paintwork back to a clean, finished look.</p>
+                </div>
+                <div class="svc-item">
+                  <h3><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Denting &amp; Painting</h3>
+                  <p>Dent removal, body work and paintwork that brings your car back to a clean, finished look after knocks and scratches.</p>
+                  <a class="book-link" href="#/book" data-service="Denting & Painting / Body Work">Book this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Car Wash & Detailing -->
+        <div class="svc-cat alt flip" id="cat-detailing">
+          <div class="wrap">
+            <div class="svc-cat-row">
+              <div class="svc-photo"><img src="assets/detailing.jpg" alt="Detailer machine-polishing the glossy black paint of a car" loading="lazy" /></div>
+              <div>
+                <div class="svc-cat-head">
+                  <h2>Car wash <span class="accent">&amp; detailing</span></h2>
+                  <p>Dubai's dust and heat are hard on paintwork and interiors. A proper wash and detail keeps your car looking its best — from just AED 25.</p>
+                </div>
+                <div class="svc-item">
+                  <h3><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Car Wash &amp; Detailing</h3>
+                  <p>Car wash and detailing to keep your car looking its best inside and out — wash packages start from just AED 25.</p>
+                  <a class="book-link" href="#/book" data-service="Car Wash & Detailing">Book this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Breakdown, Towing & Mobile -->
+        <div class="svc-cat" id="cat-roadside">
+          <div class="wrap">
+            <div class="svc-cat-row">
+              <div class="svc-photo"><img src="assets/towing.jpg" alt="Flatbed tow truck loading a car for recovery" loading="lazy" /></div>
+              <div>
+                <div class="svc-cat-head">
+                  <h2>Breakdown, towing <span class="accent">&amp; mobile service</span></h2>
+                  <p>Stuck on the road or can't get to the workshop? Help comes to you — any time of day or night.</p>
+                </div>
+                <div class="svc-item">
+                  <h3><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>24/7 Breakdown &amp; Roadside Assistance</h3>
+                  <p>Broken down anywhere, any time? Call day or night — roadside assistance and recovery are available around the clock, every day.</p>
+                  <a class="book-link" href="tel:+971569365350">Call now for help <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+                <div class="svc-item">
+                  <h3><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Car Towing</h3>
+                  <p>Safe car towing and recovery to the workshop when your car can't be driven — one call and we handle the rest.</p>
+                  <a class="book-link" href="#/book" data-service="Car Towing">Book this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+                <div class="svc-item">
+                  <h3><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Mobile Onsite Service</h3>
+                  <p>Can't come to us? Our mobile service comes to you — help at your home, office or wherever your car is.</p>
+                  <a class="book-link" href="#/book" data-service="Mobile Onsite Service">Book this service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-band">
+          <div class="wrap">
+            <h2>Not sure what your car <span class="accent">needs?</span></h2>
+            <p>Book a visit and we'll inspect it — or message us on WhatsApp and describe the problem.</p>
+            <a class="btn btn-accent" href="#/book">Book an Appointment</a>
+            <a class="btn btn-wa" href="https://wa.me/971569365350?text=Hello%20MS%20Motor%2C%20I%27d%20like%20to%20ask%20about%20a%20problem%20with%20my%20car." target="_blank" rel="noopener">Ask on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= OFFERS PAGE ================= -->
+      <div class="page" id="page-offers" data-title="Offers — MS Motor | Car Service Deals in Al Quoz, Dubai">
+        <div class="page-banner">
+          <div class="wrap">
+            <p class="crumbs"><a href="#/home">Home</a> · Offers</p>
+            <h1>Current <span class="accent">offers</span></h1>
+            <p>Real savings on the services your car needs most — book online or on WhatsApp to claim them.</p>
+          </div>
+        </div>
+
+        <section>
+          <div class="wrap">
+            <div class="offer-hero">
+              <div class="oh-photo"><img src="assets/oil.jpg" alt="Mechanic performing an oil change service under a raised car" loading="lazy" /></div>
+              <div class="oh-body">
+                <span class="offer-tag">25% Off · Limited Offer</span>
+                <h3>Minor Car Service</h3>
+                <p class="price">AED 150<small>AED 200</small></p>
+                <p>Engine oil change plus a general inspection of your car — everything in our Minor Service at a special price.</p>
+                <ul class="incl-list" aria-label="What's included">
+                  <li><span class="incl-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Engine oil change</li>
+                  <li><span class="incl-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>General vehicle inspection</li>
+                  <li><span class="incl-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Free pickup &amp; delivery available</li>
+                </ul>
+                <span class="valid">Valid till 30 December 2026</span>
+                <a class="claim" href="#/book" data-service="Minor Service">Claim this offer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
+            </div>
+
+            <div class="offer-grid">
+              <div class="offer">
+                <span class="offer-tag">Everyday Price</span>
+                <h3>Car Wash</h3>
+                <p class="price">AED 25<small style="text-decoration:none;">from</small></p>
+                <p>Keep your car clean inside Dubai's dust and heat — wash and detailing packages starting from AED 25.</p>
+                <span class="valid">Available every day, 8:00 AM – 8:00 PM</span>
+                <a href="#/book" data-service="Car Wash & Detailing">Book a wash <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
+              <div class="offer">
+                <span class="offer-tag">Fleet &amp; Regulars</span>
+                <h3>Loyalty Discounts</h3>
+                <p class="price">Special Rates</p>
+                <p>Discounts for fleet vehicles and regular customers — talk to us about looking after all your cars for less.</p>
+                <span class="valid">Ask on WhatsApp or at the workshop</span>
+                <a href="https://wa.me/971569365350?text=Hello%20MS%20Motor%2C%20I%27d%20like%20to%20ask%20about%20fleet%20and%20regular%20customer%20discounts." target="_blank" rel="noopener">Ask about discounts <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
+              <div class="offer">
+                <span class="offer-tag">Always Free</span>
+                <h3>Pickup &amp; Delivery</h3>
+                <p class="price">AED 0</p>
+                <p>Every repair includes free pickup &amp; delivery — we collect your car from home or office and bring it back when it's done.</p>
+                <span class="valid">With any booked service</span>
+                <a href="#/book">Book a service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="band-soft" style="padding-top:52px; padding-bottom:52px;">
+          <div class="wrap">
+            <div class="sec-head">
+              <h2>How to <span class="accent">claim</span></h2>
+            </div>
+            <div class="steps cols" style="margin-top:0;">
+              <div class="step">
+                <span class="step-num">01</span>
+                <h3>Book the service</h3>
+                <p>Use the appointment form or WhatsApp and mention the offer when you book.</p>
+              </div>
+              <div class="step">
+                <span class="step-num">02</span>
+                <h3>Drop off — or we collect</h3>
+                <p>Bring your car to Al Quoz, or ask for free pickup from your home or office.</p>
+              </div>
+              <div class="step">
+                <span class="step-num">03</span>
+                <h3>Pay the offer price</h3>
+                <p>The offer price is applied to your bill — no codes, no coupons, no fine print.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ================= ABOUT PAGE ================= -->
+      <div class="page" id="page-about" data-title="About Us — MS Motor | Mohammad Sadiq Motor Vehicle Repairing LLC, Dubai">
+        <div class="page-banner">
+          <div class="wrap">
+            <p class="crumbs"><a href="#/home">Home</a> · About</p>
+            <h1>About <span class="accent">MS Motor</span></h1>
+            <p>A full-service car workshop in the heart of Dubai's garage district — Al Quoz Industrial Area 4.</p>
+          </div>
+        </div>
+
+        <section>
+          <div class="wrap">
+            <div class="about-grid">
+              <div class="about-copy">
+                <div class="sec-head" style="margin-bottom:0;">
+                  <h2>The workshop</h2>
+                </div>
+                <p><strong>MS Motor — Mohammad Sadiq Motor Vehicle Repairing LLC</strong> is a full-service car workshop on Street No. 8 in Al Quoz Industrial Area 4, Dubai, near Emirates Glass — right in the heart of Dubai's garage district.</p>
+                <p>From a routine minor service to engine and gearbox repairs, computer diagnostics, denting &amp; painting and detailing, the workshop handles the complete care of your car in one place. And with <strong>free pickup &amp; delivery</strong>, a mobile onsite service and 24/7 breakdown assistance, looking after your car doesn't have to interrupt your day.</p>
+                <p>Follow MS Motor on Facebook and Instagram <strong>@msmotor.ae</strong>, or visit <strong>msmotor.ae</strong> — and when your car needs attention, book an appointment and we'll be ready for you.</p>
+                <div style="margin-top:26px; display:flex; flex-wrap:wrap; gap:12px;">
+                  <a class="btn btn-accent" href="#/book">Book an Appointment</a>
+                  <a class="btn btn-outline" href="#/services">See Our Services</a>
+                </div>
+              </div>
+              <aside class="about-facts" aria-label="Workshop details">
+                <h3>Workshop details</h3>
+                <dl>
+                  <div class="row"><dt>Business</dt><dd>Mohammad Sadiq Motor Vehicle Repairing LLC</dd></div>
+                  <div class="row"><dt>Address</dt><dd>St. No. 8, Al Quoz Industrial Area 4, Dubai (Near Emirates Glass)</dd></div>
+                  <div class="row"><dt>Opening hours</dt><dd>Monday – Sunday · 8:00 AM – 8:00 PM</dd></div>
+                  <div class="row"><dt>Phone / WhatsApp</dt><dd><a href="tel:+971569365350">+971 56 936 5350</a></dd></div>
+                  <div class="row"><dt>Email</dt><dd><a href="mailto:msmotor.ae@gmail.com">msmotor.ae@gmail.com</a></dd></div>
+                  <div class="row"><dt>Website</dt><dd><a href="https://msmotor.ae" target="_blank" rel="noopener">msmotor.ae</a></dd></div>
+                  <div class="row"><dt>Social</dt><dd>Facebook &amp; Instagram — @msmotor.ae</dd></div>
+                </dl>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <section class="band-soft" style="padding-top:56px; padding-bottom:56px;">
+          <div class="wrap">
+            <div class="sec-head">
+              <h2>What we <span class="accent">do</span></h2>
+              <p>Eighteen services across eight departments — the complete care of your car in one workshop. Tap a department to see the full detail and book.</p>
+            </div>
+            <div class="do-grid">
+              <a class="do-item" href="#/services:cat-servicing">
+                <h3>Servicing &amp; Maintenance</h3>
+                <p>Minor &amp; major services with a general inspection.</p>
+              </a>
+              <a class="do-item" href="#/services:cat-engine">
+                <h3>Engine &amp; Mechanical</h3>
+                <p>Mechanical repairs, engine &amp; gearbox work.</p>
+              </a>
+              <a class="do-item" href="#/services:cat-brakes">
+                <h3>Brakes &amp; Wheels</h3>
+                <p>Brakes, clutch, suspension &amp; wheel alignment.</p>
+              </a>
+              <a class="do-item" href="#/services:cat-electrical">
+                <h3>Electrical &amp; Diagnostics</h3>
+                <p>Electrical repairs, computer scanning, alternator &amp; starter.</p>
+              </a>
+              <a class="do-item" href="#/services:cat-ac">
+                <h3>AC Service &amp; Repair</h3>
+                <p>AC diagnosis, gas refill and repair.</p>
+              </a>
+              <a class="do-item" href="#/services:cat-bodywork">
+                <h3>Denting &amp; Painting</h3>
+                <p>Dent removal, body work and paintwork.</p>
+              </a>
+              <a class="do-item" href="#/services:cat-detailing">
+                <h3>Wash &amp; Detailing</h3>
+                <p>Car wash &amp; detailing from AED 25.</p>
+              </a>
+              <a class="do-item" href="#/services:cat-roadside">
+                <h3>Breakdown &amp; Towing</h3>
+                <p>24/7 roadside help, towing &amp; mobile onsite service.</p>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section style="padding-top:56px; padding-bottom:56px;">
+          <div class="wrap">
+            <div class="why-grid">
+              <div>
+                <div class="sec-head" style="margin-bottom:0;">
+                  <h2>Why drivers <span class="accent">choose us</span></h2>
+                </div>
+                <ul class="why-list">
+                  <li>
+                    <span class="why-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                    <div>
+                      <h3>Free pickup &amp; delivery</h3>
+                      <p>We collect your car from your home or office, repair it at the workshop, and deliver it back.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="why-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                    <div>
+                      <h3>Everything under one roof</h3>
+                      <p>Servicing, mechanical and electrical repairs, AC, brakes, bodywork and detailing in a single workshop.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="why-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                    <div>
+                      <h3>Help around the clock</h3>
+                      <p>24/7 breakdown assistance and towing — a breakdown never leaves you stranded.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="why-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                    <div>
+                      <h3>Book in one tap</h3>
+                      <p>Book online, message us on WhatsApp or call — tell us what your car needs and we'll take it from there.</p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+              <div class="why-photo">
+                <img src="assets/workshop.jpg" alt="A mechanic in the MS Motor workshop repairing a car engine with a power drill" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section style="padding-top:56px; padding-bottom:56px;">
+          <div class="wrap">
+            <div class="sec-head">
+              <h2>Opening <span class="accent">hours</span></h2>
+              <p>We are open every day of the week — and breakdown assistance runs 24/7, even outside workshop hours.</p>
+            </div>
+            <div style="max-width:560px;">
+              <table class="hours-table">
+                <tr><td>Monday</td><td>8:00 AM – 8:00 PM</td></tr>
+                <tr><td>Tuesday</td><td>8:00 AM – 8:00 PM</td></tr>
+                <tr><td>Wednesday</td><td>8:00 AM – 8:00 PM</td></tr>
+                <tr><td>Thursday</td><td>8:00 AM – 8:00 PM</td></tr>
+                <tr><td>Friday</td><td>8:00 AM – 8:00 PM</td></tr>
+                <tr><td>Saturday</td><td>8:00 AM – 8:00 PM</td></tr>
+                <tr><td>Sunday</td><td>8:00 AM – 8:00 PM</td></tr>
+                <tr><td>Breakdown assistance</td><td>24/7</td></tr>
+              </table>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ================= BOOK APPOINTMENT PAGE ================= -->
+      <div class="page" id="page-book" data-title="Book an Appointment — MS Motor | Al Quoz, Dubai">
+        <div class="page-banner">
+          <div class="wrap">
+            <p class="crumbs"><a href="#/home">Home</a> · Book Appointment</p>
+            <h1>Book an <span class="accent">appointment</span></h1>
+            <p>Fill in the form and your booking goes straight to the workshop on WhatsApp — we'll confirm your slot from there.</p>
+          </div>
+        </div>
+
+        <section>
+          <div class="wrap">
+            <div class="book-grid">
+              <div>
+                <div class="sec-head" style="margin-bottom:0;">
+                  <h2>How it <span class="accent">works</span></h2>
+                </div>
+                <div class="steps">
+                  <div class="step">
+                    <span class="step-num">01</span>
+                    <h3>Send the form</h3>
+                    <p>Tell us your car, the service you need and the date and time that suit you.</p>
+                  </div>
+                  <div class="step">
+                    <span class="step-num">02</span>
+                    <h3>We confirm on WhatsApp</h3>
+                    <p>Your booking opens in WhatsApp ready to send to <strong>+971 56 936 5350</strong> — just press send and we'll confirm.</p>
+                  </div>
+                  <div class="step">
+                    <span class="step-num">03</span>
+                    <h3>Drop off — or we collect</h3>
+                    <p>Bring your car to Al Quoz, or ask for free pickup from your home or office and delivery back when it's done.</p>
+                  </div>
+                </div>
+                <p style="margin-top:22px; color:var(--ink-soft); font-size:15.5px;">In a hurry or broken down right now? Call us on <a href="tel:+971569365350" style="color:var(--accent); font-weight:700;">+971 56 936 5350</a> — breakdown assistance is available 24/7.</p>
+              </div>
+
+              <form class="book-form" id="appointment-form" novalidate>
+                <h3>Appointment form</h3>
+                <p>Fields marked <span style="color:var(--accent); font-weight:700;">*</span> are required. Submitting opens WhatsApp with your booking ready to send.</p>
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="f-name">Your name <span class="req">*</span></label>
+                    <input id="f-name" name="name" type="text" autocomplete="name" placeholder="e.g. Ahmed Khan" required />
+                  </div>
+                  <div class="field">
+                    <label for="f-phone">Phone number <span class="req">*</span></label>
+                    <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="e.g. 05X XXX XXXX" required />
+                  </div>
+                  <div class="field full">
+                    <label for="f-car">Car make &amp; model <span class="req">*</span></label>
+                    <input id="f-car" name="car" type="text" placeholder="e.g. Toyota Land Cruiser 2021" required />
+                  </div>
+                  <div class="field full">
+                    <label for="f-service">Service needed <span class="req">*</span></label>
+                    <select id="f-service" name="service" required>
+                      <option value="">— Select a service —</option>
+                      <option>Minor Service</option>
+                      <option>Major Service</option>
+                      <option>Mechanical Repairs</option>
+                      <option>Electrical Repairs</option>
+                      <option>Engine &amp; Gearbox Repairs</option>
+                      <option>Brake &amp; Clutch Repair</option>
+                      <option>Brake &amp; Suspension</option>
+                      <option>AC Service &amp; Repair</option>
+                      <option>Denting &amp; Painting / Body Work</option>
+                      <option>Car Wash &amp; Detailing</option>
+                      <option>Battery Replacement</option>
+                      <option>24/7 Breakdown &amp; Roadside Assistance</option>
+                      <option>Computer Diagnostics</option>
+                      <option>Alternator &amp; Starter Motor Repairs</option>
+                      <option>Battery &amp; Tyre Services</option>
+                      <option>Wheel Alignment</option>
+                      <option>Car Towing</option>
+                      <option>Mobile Onsite Service</option>
+                      <option>Not sure — please advise</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="f-date">Preferred date <span class="req">*</span></label>
+                    <input id="f-date" name="date" type="date" required />
+                  </div>
+                  <div class="field">
+                    <label for="f-time">Preferred time <span class="req">*</span></label>
+                    <select id="f-time" name="time" required>
+                      <option value="">— Select a time —</option>
+                      <option>8:00 AM</option>
+                      <option>9:00 AM</option>
+                      <option>10:00 AM</option>
+                      <option>11:00 AM</option>
+                      <option>12:00 PM</option>
+                      <option>1:00 PM</option>
+                      <option>2:00 PM</option>
+                      <option>3:00 PM</option>
+                      <option>4:00 PM</option>
+                      <option>5:00 PM</option>
+                      <option>6:00 PM</option>
+                      <option>7:00 PM</option>
+                      <option>Flexible — any time</option>
+                    </select>
+                  </div>
+                  <div class="field full">
+                    <label for="f-notes">Notes (optional)</label>
+                    <textarea id="f-notes" name="notes" placeholder="Anything we should know — a noise, a warning light, pickup address…"></textarea>
+                  </div>
+                </div>
+                <p class="form-error" id="form-error">Please fill in your name, phone, car, service, date and time so we can book you in.</p>
+                <button class="btn btn-wa" type="submit">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                  Send Booking on WhatsApp
+                </button>
+                <p class="form-note">Prefer to talk first? Call us on <a href="tel:+971569365350" style="color:var(--accent); font-weight:700;">+971 56 936 5350</a> — open every day, 8:00 AM – 8:00 PM, with 24/7 breakdown assistance.</p>
+              </form>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ================= CONTACT PAGE ================= -->
+      <div class="page" id="page-contact" data-title="Contact — MS Motor | Al Quoz Industrial Area 4, Dubai">
+        <div class="page-banner">
+          <div class="wrap">
+            <p class="crumbs"><a href="#/home">Home</a> · Contact</p>
+            <h1>Get in <span class="accent">touch</span></h1>
+            <p>Call, message, email, or drop by the workshop — we're open every day.</p>
+          </div>
+        </div>
+
+        <section>
+          <div class="wrap">
+            <div class="contact-grid">
+              <div class="contact-card">
+                <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+                <h3>Call us</h3>
+                <p class="big">+971 56 936 5350</p>
+                <p>For bookings, quotes and 24/7 roadside assistance.</p>
+                <a class="action" href="tel:+971569365350">Call now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
+              <div class="contact-card">
+                <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
+                <h3>WhatsApp</h3>
+                <p class="big">+971 56 936 5350</p>
+                <p>The fastest way to reach the workshop — message us any time.</p>
+                <a class="action" href="https://wa.me/971569365350?text=Hello%20MS%20Motor%2C%20I%27d%20like%20to%20book%20my%20car%20in." target="_blank" rel="noopener">Chat on WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
+              <div class="contact-card">
+                <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+                <h3>Email us</h3>
+                <p class="big">msmotor.ae@gmail.com</p>
+                <p>Send your enquiry or fleet questions and we'll get back to you.</p>
+                <a class="action" href="mailto:msmotor.ae@gmail.com">Send an email <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
+              <div class="contact-card">
+                <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                <h3>Visit us</h3>
+                <p class="big">St. No. 8, Al Quoz Ind. Area 4</p>
+                <p>Near Emirates Glass, Dubai, UAE. Open Mon – Sun, 8:00 AM – 8:00 PM.</p>
+                <a class="action" href="https://www.google.com/maps/search/?api=1&amp;query=MS+Motor+Mohammad+Sadiq+Motor+Vehicle+Repairing+Al+Quoz+Industrial+Area+4+Dubai" target="_blank" rel="noopener">Get directions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
+            </div>
+
+            <div class="follow-row">
+              <div class="fr-copy">
+                <h3>Follow MS Motor</h3>
+                <p>Workshop updates, offers and car care posts — find us as <strong>@msmotor.ae</strong> on Facebook and Instagram, and online at <strong>msmotor.ae</strong>.</p>
+              </div>
+              <a class="btn btn-accent" href="https://www.instagram.com/msmotor.ae" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+                Instagram @msmotor.ae
+              </a>
+              <a class="btn btn-ghost" href="https://msmotor.ae" target="_blank" rel="noopener">Visit msmotor.ae</a>
+            </div>
+
+            <div class="about-grid" style="margin-top:44px;">
+              <div>
+                <div class="sec-head" style="margin-bottom:18px;">
+                  <h2>Opening <span class="accent">hours</span></h2>
+                </div>
+                <table class="hours-table">
+                  <tr><td>Monday – Sunday</td><td>8:00 AM – 8:00 PM</td></tr>
+                  <tr><td>Breakdown assistance &amp; towing</td><td>24/7</td></tr>
+                </table>
+                <p style="margin-top:16px; color:var(--ink-soft); font-size:15.5px;">Too busy to come in? Ask for <strong style="color:var(--ink);">free pickup &amp; delivery</strong> when you book — we collect your car from your home or office and bring it back when the work is done.</p>
+              </div>
+              <div>
+                <div class="sec-head" style="margin-bottom:18px;">
+                  <h2>Find <span class="accent">the workshop</span></h2>
+                </div>
+                <p style="color:var(--ink-soft); font-size:15.5px;">MS Motor, Street No. 8, Al Quoz Industrial Area 4, Dubai — near Emirates Glass, in the heart of Dubai's garage district.</p>
+                <div style="margin-top:18px; display:flex; flex-wrap:wrap; gap:12px;">
+                  <a class="btn btn-blue" href="https://www.google.com/maps/search/?api=1&amp;query=MS+Motor+Mohammad+Sadiq+Motor+Vehicle+Repairing+Al+Quoz+Industrial+Area+4+Dubai" target="_blank" rel="noopener">Get Directions</a>
+                  <a class="btn btn-accent" href="#/book">Book an Appointment</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="cta-band">
+          <div class="wrap">
+            <h2>Broken down <span class="accent">right now?</span></h2>
+            <p>Breakdown assistance and towing run 24/7 — call and we'll come to you.</p>
+            <a class="btn btn-accent" href="tel:+971569365350">Call +971 56 936 5350</a>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="foot-grid">
+          <div class="foot-brand">
+            <span class="foot-logo"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><g fill="#e8590c"><rect x="20.6" y="1.5" width="6.8" height="11" rx="2"/><rect x="20.6" y="1.5" width="6.8" height="11" rx="2" transform="rotate(45 24 24)"/><rect x="20.6" y="1.5" width="6.8" height="11" rx="2" transform="rotate(90 24 24)"/><rect x="20.6" y="1.5" width="6.8" height="11" rx="2" transform="rotate(135 24 24)"/><rect x="20.6" y="1.5" width="6.8" height="11" rx="2" transform="rotate(180 24 24)"/><rect x="20.6" y="1.5" width="6.8" height="11" rx="2" transform="rotate(225 24 24)"/><rect x="20.6" y="1.5" width="6.8" height="11" rx="2" transform="rotate(270 24 24)"/><rect x="20.6" y="1.5" width="6.8" height="11" rx="2" transform="rotate(315 24 24)"/><circle cx="24" cy="24" r="13.5"/></g><circle cx="24" cy="24" r="5.4" class="gear-hole"/></svg></span><span class="brand-name">MS Motor</span></span>
+            <p>Mohammad Sadiq Motor Vehicle Repairing LLC — car service, repairs, bodywork and detailing in Al Quoz Industrial Area 4, Dubai, with free pickup &amp; delivery.</p>
+            <div class="foot-social">
+              <a href="https://www.instagram.com/msmotor.ae" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+                Instagram
+              </a>
+              <a href="https://msmotor.ae" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                msmotor.ae
+              </a>
+            </div>
+          </div>
+          <div class="foot-col">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#/services:cat-servicing">Minor &amp; Major Service</a></li>
+              <li><a href="#/services:cat-engine">Mechanical &amp; Electrical</a></li>
+              <li><a href="#/services:cat-engine">Engine &amp; Gearbox</a></li>
+              <li><a href="#/services:cat-ac">AC Service &amp; Repair</a></li>
+              <li><a href="#/services:cat-bodywork">Denting &amp; Painting</a></li>
+              <li><a href="#/services:cat-detailing">Car Wash &amp; Detailing</a></li>
+              <li><a href="#/services:cat-roadside">24/7 Breakdown &amp; Towing</a></li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h4>Quick links</h4>
+            <ul>
+              <li><a href="#/home">Home</a></li>
+              <li><a href="#/services">Services</a></li>
+              <li><a href="#/offers">Offers</a></li>
+              <li><a href="#/about">About Us</a></li>
+              <li><a href="#/book">Book an Appointment</a></li>
+              <li><a href="#/contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="foot-col">
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="tel:+971569365350">+971 56 936 5350</a></li>
+              <li><a href="mailto:msmotor.ae@gmail.com">msmotor.ae@gmail.com</a></li>
+              <li><a href="https://wa.me/971569365350" target="_blank" rel="noopener">WhatsApp us</a></li>
+              <li class="plain">St. No. 8, Al Quoz Industrial Area 4, Dubai, UAE</li>
+              <li class="plain">Open Mon – Sun · 8:00 AM – 8:00 PM</li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-bottom">
+          <span>© 2026 MS Motor — Mohammad Sadiq Motor Vehicle Repairing LLC. All rights reserved.</span>
+          <span>Al Quoz Industrial Area 4 · Dubai</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Sticky mobile action bar -->
+    <div class="action-bar">
+      <a class="ab-call" href="tel:+971569365350">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call
+      </a>
+      <a class="ab-book" href="#/book">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+        Book
+      </a>
+      <a class="ab-wa" href="https://wa.me/971569365350?text=Hello%20MS%20Motor%2C%20I%27d%20like%20to%20book%20my%20car%20in." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+
+    <script>
+      (function () {
+        var ROUTES = ['home', 'services', 'offers', 'about', 'book', 'contact'];
+        var pages = {};
+        ROUTES.forEach(function (r) { pages[r] = document.getElementById('page-' + r); });
+        var navLinks = document.querySelectorAll('[data-route]');
+        var mobileNav = document.getElementById('mobile-nav');
+        var menuBtn = document.getElementById('menu-btn');
+
+        function closeMenu() {
+          mobileNav.classList.remove('open');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        menuBtn.addEventListener('click', function () {
+          var open = mobileNav.classList.toggle('open');
+          menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+
+        function parseHash() {
+          var h = window.location.hash.replace(/^#\/?/, '');
+          var parts = h.split(':');
+          var route = parts[0] || 'home';
+          var anchor = parts[1] || null;
+          // Legacy single-page anchors from the previous version.
+          var legacy = { top: 'home', why: 'about' };
+          if (legacy[route]) route = legacy[route];
+          if (ROUTES.indexOf(route) === -1) route = 'home';
+          return { route: route, anchor: anchor };
+        }
+
+        function showPage() {
+          var parsed = parseHash();
+          ROUTES.forEach(function (r) {
+            if (pages[r]) pages[r].classList.toggle('active', r === parsed.route);
+          });
+          navLinks.forEach(function (link) {
+            link.classList.toggle('active', link.getAttribute('data-route') === parsed.route);
+          });
+          var page = pages[parsed.route];
+          if (page && page.getAttribute('data-title')) {
+            document.title = page.getAttribute('data-title').replace(/&amp;/g, '&');
+          }
+          closeMenu();
+          if (parsed.anchor) {
+            var target = document.getElementById(parsed.anchor);
+            if (target) {
+              setTimeout(function () { target.scrollIntoView({ block: 'start' }); }, 30);
+              return;
+            }
+          }
+          window.scrollTo(0, 0);
+        }
+
+        window.addEventListener('hashchange', showPage);
+        showPage();
+
+        /* ---------- Appointment form ---------- */
+        var form = document.getElementById('appointment-form');
+        var serviceSelect = document.getElementById('f-service');
+        var dateInput = document.getElementById('f-date');
+        var errorBox = document.getElementById('form-error');
+
+        var today = new Date();
+        var iso = today.getFullYear() + '-' + String(today.getMonth() + 1).padStart(2, '0') + '-' + String(today.getDate()).padStart(2, '0');
+        dateInput.min = iso;
+
+        // "Book this service" links pre-select the service in the form.
+        var bookLinks = document.querySelectorAll('[data-service]');
+        bookLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            var wanted = link.getAttribute('data-service');
+            for (var i = 0; i < serviceSelect.options.length; i++) {
+              if (serviceSelect.options[i].text === wanted || serviceSelect.options[i].value === wanted) {
+                serviceSelect.selectedIndex = i;
+                break;
+              }
+            }
+          });
+        });
+
+        function prettyDate(value) {
+          if (!value) return '';
+          var parts = value.split('-');
+          var d = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+          return d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+        }
+
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+          var name = document.getElementById('f-name').value.trim();
+          var phone = document.getElementById('f-phone').value.trim();
+          var car = document.getElementById('f-car').value.trim();
+          var service = serviceSelect.value;
+          var date = dateInput.value;
+          var time = document.getElementById('f-time').value;
+          var notes = document.getElementById('f-notes').value.trim();
+
+          if (!name || !phone || !car || !service || !date || !time) {
+            errorBox.style.display = 'block';
+            errorBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            return;
+          }
+          errorBox.style.display = 'none';
+
+          var lines = [
+            'Hello MS Motor, I would like to book an appointment.',
+            '',
+            'Name: ' + name,
+            'Phone: ' + phone,
+            'Car: ' + car,
+            'Service: ' + service,
+            'Preferred date: ' + prettyDate(date),
+            'Preferred time: ' + time
+          ];
+          if (notes) lines.push('Notes: ' + notes);
+
+          var url = 'https://wa.me/971569365350?text=' + encodeURIComponent(lines.join('\n'));
+          window.open(url, '_blank', 'noopener');
+        });
+      })();
+    </script>
+
+  </body>
+</html>
